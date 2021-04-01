@@ -5,6 +5,7 @@
 - Must have proper git knowledge (cherry-picking, fixing conflicts, rebasing[dropping, squashing], etc.)
 - Your device sources should have a clear showcase of your basic git skills
 - Your device sources must be the exact ones with the exact commits and modifications you used to build
+- Your commit history shouldn't be just "update [FILE]", it should explain what the commit does exactly
 - Your device's sources commit authorship **HAS TO BE** correct
 - Basic knowledge of reading logcats and managing basic device-related errors/bugs
 - Any modification to the rom source that is required, should be approved by the dev team
