@@ -7,6 +7,7 @@
 - Your device sources must be the exact ones with the exact commits and modifications you used to build
 - Your commit history shouldn't be just "update [FILE]", it should explain what the commit does exactly
 - Your device's sources commit authorship **HAS TO BE** correct
+- If you have device parts/specific settings, they have to compy with our [requirements](https://github.com/Project-Fluid-Devices/official_devices/wiki/Device-Parts)
 - Basic knowledge of reading logcats and managing basic device-related errors/bugs
 - Any modification to the rom source that is required, should be approved by the dev team
 - The maintainer must ship builds monthly
