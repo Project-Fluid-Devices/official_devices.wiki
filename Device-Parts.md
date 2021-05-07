@@ -1,0 +1,3 @@
+## Our view on device parts
+
+Device specific settings are a thing on any device, but recently there has been a trend of, well making them anything but device settings. Our look on device parts is that they should contain **ONLY** device specific settings (Dirac, doze, etc.) and potentially some features to improve/fix specific hardware issues (eg. kcal for Xiaomi's display retention). Things like SELinux switches and CPU controllers are completely unneeded in device parts. Some monitoring features may be allowed under conditions but there is a small number of things that can fall in that category outside the mentioned allowed categories.
