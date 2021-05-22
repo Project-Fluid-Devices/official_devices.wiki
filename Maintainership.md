@@ -5,6 +5,7 @@
 - Must have proper git knowledge (cherry-picking, fixing conflicts, rebasing[dropping, squashing], etc.)
 - Your device sources should have a clear showcase of your basic git skills
 - Your device sources must be the exact ones with the exact commits and modifications you used to build
+- Your device sources shouldn't have unused overlays
 - Your commit history shouldn't be just "update [FILE]", it should explain what the commit does exactly
 - Your device's sources commit authorship **HAS TO BE** correct
 - If you have device parts/specific settings, they have to compy with our [requirements](https://github.com/Project-Fluid-Devices/official_devices/wiki/Device-Parts)
