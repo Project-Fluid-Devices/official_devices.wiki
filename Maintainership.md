@@ -15,6 +15,7 @@
 - The maintainer must build with the **OFFICIAL** build tag
 - The maintainer must be able to communicate in English
 - The maintainer must not have a history of kanging
+- The maintainer must not maintain more than 2 ROMs at once
 - The maintainer must have a way to give access to device sources for a team member to review them
 - Device-specific groups and XDA threads are not mandatory
 
